@@ -14,7 +14,7 @@ Before this: a PhD in chemistry, five years in drug discovery, then security con
 
 | Repo | What it is |
 |---|---|
-| [mcp-memory-server](https://github.com/AusDavo/mcp-memory-server) | Shared memory for my agents: Postgres + pgvector, hybrid search, scoped keys. A 53-query golden set picked the local embedding model and caught a search regression I'd shipped. Python. |
+| [mcp-memory-server](https://github.com/AusDavo/mcp-memory-server) | Shared memory for my agents: Postgres + pgvector, hybrid search, scoped keys. A 53-query golden set picked the local embedding model and caught a search regression I'd shipped; [the public eval](https://github.com/AusDavo/mcp-memory-server/tree/master/eval) reproduces it on invented data. Python. |
 | [winthistle](https://github.com/AusDavo/winthistle) | Opens a batch of Lightning channels in one transaction from a cold-storage multisig, and holds the funding transaction back until every channel is recoverable. Used on mainnet. Go. |
 | [nostr-dead-man-switch](https://github.com/AusDavo/nostr-dead-man-switch) | A dead man's switch that treats your normal Nostr activity as proof of life. Multi-arch images, versioned on-disk state, known failure modes written down. Go. |
 | [gatekeeper](https://github.com/AusDavo/gatekeeper) | Checks that each multisig cosigner really controls their key. Runs entirely in the browser; CertainKey's signing step uses it. |
