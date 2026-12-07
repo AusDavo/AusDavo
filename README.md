@@ -3,7 +3,7 @@
 I build software and run the infrastructure it lives on. Brisbane, Australia.
 
 - **[mHub](https://mhub.au)**: co-founder and engineer. Instant laser-cutting quotes from uploaded CAD, with orders routed to Australian fabrication shops. My co-founder built the quoting engine; I built everything around it. Nearly 1,000 merged PRs since March 2026, through a spec, build and review harness I designed. ([How I ship it](https://blog.dpinkerton.com/posts/how-i-ship-mhub-with-a-crew-of-agents/))
-- **Escape Hatch** (Bitcoin-backed lending): I run infrastructure and security, about 40 hosts built from Git through Ansible, and serve the company's in-house LLMs on a DGX Spark.
+- **[Escape Hatch](https://escapehatch.global)** (Bitcoin-backed lending): I run infrastructure and security, about 40 hosts built from Git through Ansible, and serve the company's in-house LLMs on a DGX Spark.
 - **[CertainKey](https://certainkey.dpinkerton.com)**: verification reports that let SMSF auditors confirm Bitcoin holdings and key control without moving funds. Small, with paying customers.
 
 Before this: a PhD in chemistry, five years in drug discovery, then security consulting. The habit I kept is measuring a change before I believe it.
