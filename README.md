@@ -19,7 +19,6 @@ Before this: a PhD in chemistry, five years in drug discovery, then security con
 | [nostr-dead-man-switch](https://github.com/AusDavo/nostr-dead-man-switch) | A dead man's switch that treats your normal Nostr activity as proof of life. Multi-arch images, versioned on-disk state, known failure modes written down. Go. |
 | [gatekeeper](https://github.com/AusDavo/gatekeeper) | Checks that each multisig cosigner really controls their key. Runs entirely in the browser; CertainKey's signing step uses it. |
 | [caddy-oauth2-proxy-auth-template](https://github.com/AusDavo/caddy-oauth2-proxy-auth-template) | Single sign-on with group checks in front of self-hosted apps (Caddy, OAuth2 Proxy, OIDC). |
-| [fastmail-mcp](https://github.com/AusDavo/fastmail-mcp) | The MCP server I use for email, contacts and calendar every day (a fork, with my changes). |
 
 **Upstream:** a CalDAV sync fix merged into [Easy!Appointments](https://github.com/alextselegidis/easyappointments), a Docker deployment merged into [Seed-E](https://github.com/benjamin-jarvie/Seed-E), and a server-binding option open on [SimpleX Chat](https://github.com/simplex-chat/simplex-chat/pull/6609).
 
